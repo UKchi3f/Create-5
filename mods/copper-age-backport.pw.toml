@@ -1,13 +1,13 @@
 name = "Copper Age Backport"
-filename = "copperagebackport-neoforge-1.21.1-0.1.5.1-pre.jar"
+filename = "copperagebackport-neoforge-1.21.1-0.1.5.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "eabd4b4eaefe39913dd5d9ce9a38bab470d9a8b8"
-mode = "metadata:curseforge"
+url = "https://www.curseforge.com/api/v1/mods/1386823/files/8988105/download"
+hash-format = "sha256"
+hash = "5f0a707cc3a191f6c56971572211c20bc36537ea07025cc7eef38fcdb63cc223"
 
 [update]
 [update.curseforge]
-file-id = 9051953
+file-id = 8988105
 project-id = 1386823
