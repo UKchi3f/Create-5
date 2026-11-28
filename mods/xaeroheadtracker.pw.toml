@@ -1,13 +1,13 @@
 name = "XaeroHeadTracker"
-filename = "XaeroHeadTracker-2.1.0-neoforge-1.21.1.jar"
+filename = "XaeroHeadTracker-2.3.0-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bede73449ea14e2071a9b5fb4bc7f6d79c489b1d"
+hash = "4cab76d0e2a67d79d3b5edff24c850acb18174e8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9309225
+file-id = 9483833
 project-id = 1597062
