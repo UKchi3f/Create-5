@@ -1,13 +1,13 @@
 name = "Greenhouse Gardener - A MineColonies Add-On"
-filename = "greenhousegardener-01.02.008.jar"
+filename = "greenhousegardener-01.02.009.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3959624f607be0ec96e8e36eaf77aa1a86fdf96d"
+hash = "c84b637f357627af2701d98856998d8fb2d89761"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9366019
+file-id = 9809312
 project-id = 1535902
