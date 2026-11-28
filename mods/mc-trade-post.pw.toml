@@ -1,13 +1,13 @@
 name = "Trade Post for MineColonies"
-filename = "mctradepost-1.07.005-1.21.1.jar"
+filename = "mctradepost-1.07.007-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1594bb6d08ae95a399fca1f0c4f09534cf58299f"
+hash = "eb26a2858e156565472dd454320793b79f46abd2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9412381
+file-id = 9785183
 project-id = 1288791
