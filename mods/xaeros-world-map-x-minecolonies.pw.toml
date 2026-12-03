@@ -1,0 +1,13 @@
+name = "Xaero's World Map x MineColonies"
+filename = "minecoloniexaeroscompat-1.2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "b54601419da7c77119c2880953fff1bef8a8ebe8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9306472
+project-id = 1759965

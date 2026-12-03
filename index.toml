@@ -117,7 +117,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "c3f2e561c796a3d9e5188b454bfa63b55eccc5b1c78d527c3f1598b3adb233ae"
+hash = "1d6610c40f26240ba7d78debbd9352f497dc1f6c6a0e6ac1f0df95ed943a445f"
 metafile = true
 
 [[files]]
@@ -227,7 +227,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "3b1b6163af92aa709dbc1800f76654db759a6ae590a6dd1858509138e1a70d6c"
+hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
 metafile = true
 
 [[files]]
@@ -237,7 +237,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-cyber-goggles.pw.toml"
-hash = "1b9218379f141a01e5ae4d089ec0d99aa6c5c11ab8304db1b2103eabaf909669"
+hash = "901a3f562b6ebc228586e2f5ea8f6e2e67ff49c68c138a0652fa23240d2ec678"
 metafile = true
 
 [[files]]
@@ -272,7 +272,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "be0036035951859b6dd8ae612acbbdd403f838c284a180459d36726ca259933d"
+hash = "3ed1023f1adc6e29f8fb634a494a960b60fb3316541d9feb33002d8be657962e"
 metafile = true
 
 [[files]]
@@ -282,12 +282,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-fast-schematiccannon.pw.toml"
-hash = "e5e9bba2a89cf10702f9acc4c419810845c519a5685cd3b450f3e5ae147c6899"
+hash = "b9fa8358e91cc9c404f8673c0d4a414ef94ab2e78195d1822debdc3f52fb78f1"
 metafile = true
 
 [[files]]
 file = "mods/create-food.pw.toml"
-hash = "73759cd3dcf7f7baee8cea99d3e8fac3dcfac8929995c5c9021384ef89566fbe"
+hash = "706804c553a014bc02915c6a5f9aaa48e79e7ab5a2ad8e28a52e1b23c5d4b8ec"
 metafile = true
 
 [[files]]
@@ -362,7 +362,7 @@ metafile = true
 
 [[files]]
 file = "mods/createaddition.pw.toml"
-hash = "e55818e04fcaeb7bc0edce1cec106bc88cfd56d2bdbcc228fb374f797ef598cc"
+hash = "8913bb244d45ff085d444bd9c0ea236ffb3414a608554766140a208ac973a5a6"
 metafile = true
 
 [[files]]
@@ -377,7 +377,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "6b6683fd8ec53d10d4fbef3b3d53922a1aaa8ef4d2e4b52bb819dc451f5d6b3d"
+hash = "48bdcf0ab456ddb4aee721dce46717e6011f0576631c608bb1c6a13f215dca98"
 metafile = true
 
 [[files]]
@@ -487,7 +487,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "50109154721adb4a72b7f2d034b1839aea2221d84bce2c40a6dfd98368363716"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
 
 [[files]]
@@ -532,7 +532,7 @@ metafile = true
 
 [[files]]
 file = "mods/mc-trade-post.pw.toml"
-hash = "5f45150ecb03c9521c81633506dbdaadca905fa5a3da0768c1a0cdcf32edb4db"
+hash = "e979020e30bfb5ea9a1c3fd6eb7154b6bf3447781963eebabe78ad9d61999a8a"
 metafile = true
 
 [[files]]
@@ -552,7 +552,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "29a56441dd13cdf73afc0b3fd645978e2c0688bf9a8d99dfaff49a69904a4483"
+hash = "e3571f931a9d6be350f79b7f31e799075ddd87c00bee2462c9ecf11a75620715"
 metafile = true
 
 [[files]]
@@ -612,7 +612,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymorph.pw.toml"
-hash = "7e3027c119bbd5e6af324be80fb8b7328c091d0b63955e26952e71acc329d8f1"
+hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
 metafile = true
 
 [[files]]
@@ -662,7 +662,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "a1f6bfecd4098396ad7df0ec212ebd5b76fe1c14223f9e4a712eb16738fc5b7a"
+hash = "ff2b1b18b45cd200ed7f17e37f9ad714f56986675d0ca70d6e5e78a6753da18e"
 metafile = true
 
 [[files]]
@@ -672,7 +672,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "3fc6fd4a464740bd6cfe89571517cfda837dbad69f0218ef1159b527b1be45d6"
+hash = "691cb7584e21951c5c7594cf23d4fb1e1f3d07c1ca149e80a1aaa76c3c89dc75"
 metafile = true
 
 [[files]]
@@ -682,12 +682,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "1828dc11ca2009d47d05737794fbf84029216691679182c90e4f36c828dd6380"
+hash = "cf7a1bb528489487000e6c4af0cbd53aceea6435dbdfae2bc6521f7832ba789a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "bfd7c76112282a9fff343cbd91c7c95f814b88705309b95aebea60e89a95fb25"
+hash = "ee22b07da1f1e16d2d4a5e3f49c6e979f9fb3612d802870c2a879578007c87e2"
 metafile = true
 
 [[files]]
@@ -697,7 +697,7 @@ metafile = true
 
 [[files]]
 file = "mods/stellarcreateoptimization.pw.toml"
-hash = "e6e457f4ddf69da600caa2a8d9865bfbf487e7bb42b0aa58bbe8297bd26f329d"
+hash = "e1a16ad7bd5a74b5e5f501cc02ed7a4e624fc108bd901a1fcd0898878c7d7052"
 metafile = true
 
 [[files]]
@@ -772,7 +772,7 @@ metafile = true
 
 [[files]]
 file = "mods/twilight-delight.pw.toml"
-hash = "f0a62397e47d99d4ca2ca9e88c4d99c8519faf5b2626118922e5b095f0d5b4bc"
+hash = "a2db393e588b3e818a50d1fa95d80b9323ce33134725faed1358c538ab6ed447"
 metafile = true
 
 [[files]]
@@ -812,7 +812,7 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "5b5bd2037476c14657783db631cdc79045bdac8b94a24efe940b2ed3992a8090"
+hash = "27c608851c1f6dabef7ad809aa1479a6997c8eb73470861059052420356b4764"
 metafile = true
 
 [[files]]
@@ -838,6 +838,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "5604013bfdf61b3554756f274e2b055d9d1783594d4a342c0daa710b4b777afd"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map-x-minecolonies.pw.toml"
+hash = "4544793326aab4bc4095d975cd4ab6c0e5381b887c8ad2702d76c18ef99a92de"
 metafile = true
 
 [[files]]

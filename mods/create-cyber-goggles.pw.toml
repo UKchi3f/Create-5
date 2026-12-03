@@ -1,13 +1,13 @@
 name = "Create: Cyber Goggles"
-filename = "create_cyber_goggles-1.21.1-8.7.0-neoforge.jar"
+filename = "create_cyber_goggles-neoforge-1.21.1-8.8.12.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f4221a3297cfb62f0444e3fd53235c8662e0470f"
+hash = "59b4012b7d86ca97e4da8f5a5c83c565f7aa9398"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9335247
+file-id = 9986240
 project-id = 1233804
